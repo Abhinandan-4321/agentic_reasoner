@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Model weights
+models/agent_model/
+
+# Cache and logs
+__pycache__/
+*.log
+*.pt
+*.bin
+*.safetensors
+logs/
+
+# Temporary outputs
+validation_results.csv
+*.tmp
+*.ipynb_checkpoints
